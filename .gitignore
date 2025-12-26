@@ -1,0 +1,10 @@
+
+/build/
+/_DEPLOY/
+*.exe
+*.dll
+*.obj
+*.o
+*.pdb
+/vcpkg_installed/
+
